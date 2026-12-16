@@ -1,5 +1,5 @@
-# KR2 template
+# Контрольная работа № 2 · Вариант 1
 
-Counter service on Flask + Redis.
+Веб-приложение на Flask считает обращения к главной странице и сохраняет счётчик в Redis. Исходный шаблон взят из [репозитория курса](https://gitverse.ru/dgimatdinov/kr2-template). Файл с паролем исключён из опубликованной истории.
 
-Local run: `pip install -r requirements.txt && flask --app app run`
+Готовая конфигурация находится в ветке [kr2/variant-1](https://github.com/778tre/devops-kr2/tree/kr2/variant-1). Изменения можно проверить в [запросе на слияние № 1](https://github.com/778tre/devops-kr2/pull/1).
