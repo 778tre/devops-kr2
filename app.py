@@ -1,3 +1,4 @@
+# KR2: Ведзижев
 import os
 import socket
 
